@@ -106,7 +106,7 @@ def main() -> None:
     with st.sidebar:
         st.image("img/gkj.jpg")
         st.write("---")
-        st.write("AI App created by @ Gurpreet Kaur")
+        
 
     st.header("Image-to-Story Converter")
     uploaded_file: Any = st.file_uploader("Please choose a file to upload", type="jpg")
